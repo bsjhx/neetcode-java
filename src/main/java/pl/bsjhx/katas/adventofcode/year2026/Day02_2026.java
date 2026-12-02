@@ -1,0 +1,76 @@
+package pl.bsjhx.katas.adventofcode.year2026;
+
+import pl.bsjhx.katas.adventofcode.Advent;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+public class Day02_2026 implements Advent {
+
+    @Override
+    public long calculatePartOne() throws IOException {
+        ClassLoader classloader = Thread.currentThread().getContextClassLoader();
+        try (InputStream is = classloader.getResourceAsStream("adventofcode2026/day2.txt");
+             BufferedReader reader = new BufferedReader(new InputStreamReader(is))) {
+            String line;
+            line = reader.readLine();
+
+            List<Character> map = List.of('r', 'o', 'y', 'g', 'b', 'v');
+            int mapPos = 1;
+
+            int pos = 0;
+            int counter = 0;
+
+            while (pos < line.length()) {
+                counter++;
+                char curr = line.charAt(pos);
+                if (curr == map.get(mapPos)) {
+                    pos++;
+                }
+                mapPos++;
+                if (mapPos == map.size()) {
+                    mapPos = 0;
+                }
+
+            }
+
+            return counter;
+        }
+    }
+
+    @Override
+    public long calculatePartTwo() throws IOException {
+        ClassLoader classloader = Thread.currentThread().getContextClassLoader();
+        try (InputStream is = classloader.getResourceAsStream("adventofcode2026/day2.txt");
+             BufferedReader reader = new BufferedReader(new InputStreamReader(is))) {
+            String line;
+            line = reader.readLine();
+
+            List<Character> map = List.of('r', 'o', 'y', 'g', 'b', 'v');
+            int mapPos = 1;
+
+            int pos = 0;
+            int counter = 0;
+
+            while (pos < line.length()) {
+                char curr = line.charAt(pos);
+                if (curr == map.get(mapPos)) {
+                    pos++;
+                } else {
+                    mapPos++;
+                    if (mapPos == map.size()) {
+                        mapPos = 0;
+                    }
+                }
+                counter++;
+            }
+
+            return counter;
+        }
+    }
+}
