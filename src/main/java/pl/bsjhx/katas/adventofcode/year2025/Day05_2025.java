@@ -1,6 +1,6 @@
 package pl.bsjhx.katas.adventofcode.year2025;
 
-import pl.bsjhx.katas.adventofcode.Advent;
+import pl.bsjhx.katas.adventofcode.common.Advent;
 import pl.bsjhx.katas.adventofcode.common.MultiRange;
 import pl.bsjhx.katas.adventofcode.common.Range;
 
@@ -9,7 +9,6 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 public class Day05_2025 implements Advent {

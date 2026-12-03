@@ -1,6 +1,7 @@
 package pl.bsjhx.katas.adventofcode.year2026;
 
-import pl.bsjhx.katas.adventofcode.Advent;
+import pl.bsjhx.katas.adventofcode.common.Advent;
+import pl.bsjhx.katas.adventofcode.common.Adventable;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -9,12 +10,12 @@ import java.io.InputStreamReader;
 import java.util.*;
 import java.util.stream.Collectors;
 
-public class Day02_2026 implements Advent {
+public class Day02_2026 implements Adventable {
 
     @Override
-    public long calculatePartOne() throws IOException {
+    public long calculatePartOne(String path) throws Exception {
         ClassLoader classloader = Thread.currentThread().getContextClassLoader();
-        try (InputStream is = classloader.getResourceAsStream("adventofcode2026/day2.txt");
+        try (InputStream is = classloader.getResourceAsStream(path);
              BufferedReader reader = new BufferedReader(new InputStreamReader(is))) {
             String line;
             line = reader.readLine();
@@ -43,9 +44,9 @@ public class Day02_2026 implements Advent {
     }
 
     @Override
-    public long calculatePartTwo() throws IOException {
+    public long calculatePartTwo(String path) throws Exception {
         ClassLoader classloader = Thread.currentThread().getContextClassLoader();
-        try (InputStream is = classloader.getResourceAsStream("adventofcode2026/day2.txt");
+        try (InputStream is = classloader.getResourceAsStream(path);
              BufferedReader reader = new BufferedReader(new InputStreamReader(is))) {
             String line;
             line = reader.readLine();

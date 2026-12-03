@@ -1,8 +1,14 @@
-package pl.bsjhx.katas.adventofcode;
+package pl.bsjhx.katas.adventofcode.common;
 
 import java.io.IOException;
 import java.util.List;
 
+/**
+ * @deprecated Use {@link Adventable} instead.
+ */
+@Deprecated(
+        since = "This interface is deprecated and will be removed in future versions."
+)
 public interface Advent {
 
     List<List<Integer>> DIRECTIONS = List.of(

@@ -1,6 +1,6 @@
 package pl.bsjhx.katas.adventofcode.year2025;
 
-import pl.bsjhx.katas.adventofcode.Advent;
+import pl.bsjhx.katas.adventofcode.common.Advent;
 import pl.bsjhx.katas.adventofcode.common.Pair;
 
 import java.io.BufferedReader;
