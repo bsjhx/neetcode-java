@@ -19,7 +19,7 @@ public class Day03_2026 implements Adventable {
             for (int j = 0; j < map.getFirst().size(); j++) {
                 if (map.get(i).get(j).equals("#")) {
                     int l = 1;
-                    while (i + l < map.size() && j + l < map.getFirst().size()) {
+                    while (Adventable.isInMap(i + l, j + l, map)) {
                         if (map.get(i + l).get(j + l).equals("#")
                                 && map.get(i).get(j + l).equals("#")
                                 && map.get(i + l).get(j).equals("#")
@@ -37,7 +37,34 @@ public class Day03_2026 implements Adventable {
 
     @Override
     public long calculatePartTwo(String path) throws Exception {
-        return 0;
+        List<List<String>> map = readFromFile(path);
+        int c = 0;
+        for (int i = 0; i < map.size(); i++) {
+            for (int j = 0; j < map.getFirst().size(); j++) {
+                if (map.get(i).get(j).equals("#")) {
+                    int l = 1;
+                    int r = 0;
+                    do {
+                        if (Adventable.isInMap(i + r, j + l - r, map)
+                                && Adventable.isInMap(i + l, j + l - (2 * r), map)
+                                && Adventable.isInMap(i + l - r, j - r, map)
+                                && map.get(i + r).get(j + l - r).equals("#")
+                                && map.get(i + l).get(j + l - (2 * r)).equals("#")
+                                && map.get(i + l - r).get(j - r).equals("#")
+                        ) {
+                            c++;
+                        }
+
+                        r++;
+                        if (r == l) {
+                            l++;
+                            r = 0;
+                        }
+                    } while (l <= map.size());
+                }
+            }
+        }
+        return c;
     }
 
     private List<List<String>> readFromFile(String path) throws Exception {
