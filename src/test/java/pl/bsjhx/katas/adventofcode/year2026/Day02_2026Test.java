@@ -15,6 +15,8 @@ class Day02_2026Test {
     }
 
     @Test
-    void calculatePartTwo() {
+    void calculatePartTwo() throws IOException {
+        var d = new Day02_2026();
+        assertEquals(32, d.calculatePartTwo());
     }
 }
