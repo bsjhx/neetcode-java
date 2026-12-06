@@ -43,10 +43,10 @@
 ## Module 4. Zaawansowana synchronizacja
 
 - [X] `ReentrantLock`
-- [ ] `ReadWriteLock`
-- [ ] `AtomicInteger`, `AtomicReference`
-- [ ] `ConcurrentHashMap`
-- [ ] `BlockingQueue`
+- [X] `ReadWriteLock`
+- [X] `AtomicInteger`, `AtomicReference`
+- [X] `ConcurrentHashMap`
+- [X] `BlockingQueue`
 - [ ] `CountDownLatch`
 - [ ] `CyclicBarrier`
 - [ ] `Semaphore`
