@@ -47,8 +47,8 @@
 - [X] `AtomicInteger`, `AtomicReference`
 - [X] `ConcurrentHashMap`
 - [X] `BlockingQueue`
-- [ ] `CountDownLatch`
-- [ ] `CyclicBarrier`
+- [X] `CountDownLatch`
+- [X] `CyclicBarrier`
 - [ ] `Semaphore`
 
 **Zadanie:** Wielowątkowy system producentów i konsumentów.
