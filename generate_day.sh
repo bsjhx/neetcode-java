@@ -10,10 +10,10 @@ fi
 
 DAY_PADDED=$(printf "%02d" "$DAY")
 
-MAIN_JAVA_DIR="src/main/java/pl/bsjhx/katas/adventofcode/year${YEAR}"
-TEST_JAVA_DIR="src/test/java/pl/bsjhx/katas/adventofcode/year${YEAR}"
-MAIN_RES_DIR="src/main/resources/adventofcode2025"
-TEST_RES_DIR="src/test/resources/adventofcode2025"
+MAIN_JAVA_DIR="adventofcode/src/main/java/pl/bsjhx/katas/adventofcode/year${YEAR}"
+TEST_JAVA_DIR="adventofcode/src/test/java/pl/bsjhx/katas/adventofcode/year${YEAR}"
+MAIN_RES_DIR="adventofcode/src/main/resources/adventofcode2025"
+TEST_RES_DIR="adventofcode/src/test/resources/adventofcode2025"
 
 MAIN_CLASS="Day${DAY_PADDED}_${YEAR}"
 TEST_CLASS="Day${DAY_PADDED}_${YEAR}Test"

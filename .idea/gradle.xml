@@ -9,6 +9,10 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/adventofcode" />
+            <option value="$PROJECT_DIR$/designpatterns" />
+            <option value="$PROJECT_DIR$/neetcode" />
+            <option value="$PROJECT_DIR$/threads" />
           </set>
         </option>
       </GradleProjectSettings>

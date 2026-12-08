@@ -1,2 +1,6 @@
 rootProject.name = 'neet-code'
 
+include 'adventofcode'
+include 'designpatterns'
+include 'neetcode'
+include 'threads'
