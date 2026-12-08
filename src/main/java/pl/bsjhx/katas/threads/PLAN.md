@@ -49,7 +49,7 @@
 - [X] `BlockingQueue`
 - [X] `CountDownLatch`
 - [X] `CyclicBarrier`
-- [ ] `Semaphore`
+- [X] `Semaphore`
 
 **Zadanie:** Wielowątkowy system producentów i konsumentów.
 
