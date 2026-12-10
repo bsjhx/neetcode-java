@@ -1,18 +1,17 @@
-package pl.bsjhx.katas.threads;
+package pl.bsjhx.katas.threads.modules13;
 
-import java.sql.SQLOutput;
 import java.util.concurrent.locks.ReentrantLock;
 
-public class Task_2_Module_3 {
+public class Task_3_Module_3 {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws InterruptedException {
         var lock = new ReentrantLock();
 
         var t1 = new Thread(() -> {
             lock.lock();
             try {
                 System.out.println("Thread 1 acquired the lock.");
-                Thread.sleep(5000);
+                Thread.sleep(10_000);
             } catch (InterruptedException e) {
                 Thread.currentThread().interrupt();
             } finally {
@@ -23,23 +22,24 @@ public class Task_2_Module_3 {
 
         var t2 = new Thread(() -> {
             try {
-                Thread.sleep(1000);
-                if (lock.tryLock(2, java.util.concurrent.TimeUnit.SECONDS)) {
-                    try {
-                        System.out.println("Lock acquired");
-                    } finally {
-                        lock.unlock();
-                    }
-                } else {
-                    System.out.println("Could not acquire lock");
+                lock.lockInterruptibly();
+                try {
+                    System.out.println("Lock acquired");
+                } finally {
+                    lock.unlock();
                 }
+
             } catch (InterruptedException e) {
+                System.out.println("Thread 2 was interrupted while waiting for the lock.");
                 Thread.currentThread().interrupt();
             }
         });
 
         t1.start();
         t2.start();
+
+        Thread.sleep(2000);
+        t2.interrupt();
 
     }
 }

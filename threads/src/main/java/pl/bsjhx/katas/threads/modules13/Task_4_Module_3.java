@@ -1,4 +1,4 @@
-package pl.bsjhx.katas.threads;
+package pl.bsjhx.katas.threads.modules13;
 
 import java.util.HashMap;
 import java.util.Map;

@@ -1,4 +1,4 @@
-package pl.bsjhx.katas.threads;
+package pl.bsjhx.katas.threads.modules13;
 
 public class Task5 {
 

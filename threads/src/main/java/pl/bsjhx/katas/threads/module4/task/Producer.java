@@ -1,4 +1,4 @@
-package pl.bsjhx.katas.threads.module3.task;
+package pl.bsjhx.katas.threads.module4.task;
 
 import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.atomic.AtomicInteger;

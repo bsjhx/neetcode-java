@@ -1,4 +1,4 @@
-package pl.bsjhx.katas.threads.module3.task;
+package pl.bsjhx.katas.threads.module4.task;
 
 import java.util.ArrayList;
 import java.util.List;

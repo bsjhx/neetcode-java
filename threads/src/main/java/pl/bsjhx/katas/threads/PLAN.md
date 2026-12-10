@@ -57,7 +57,7 @@
 
 ## Module 5. CompletableFuture i programowanie asynchroniczne
 
-- [ ] `CompletableFuture`
+- [X] `CompletableFuture`
 - [ ] `thenApply` vs `thenCompose`
 - [ ] `thenCombine`
 - [ ] `allOf` / `anyOf`

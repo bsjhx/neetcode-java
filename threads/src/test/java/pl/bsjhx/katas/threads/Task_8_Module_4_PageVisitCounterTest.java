@@ -2,6 +2,7 @@ package pl.bsjhx.katas.threads;
 
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
+import pl.bsjhx.katas.threads.module4.Task_8_Module_4_PageVisitCounter;
 
 import java.util.ArrayList;
 import java.util.List;

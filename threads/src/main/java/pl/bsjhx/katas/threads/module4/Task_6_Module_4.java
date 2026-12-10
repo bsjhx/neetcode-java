@@ -1,4 +1,4 @@
-package pl.bsjhx.katas.threads;
+package pl.bsjhx.katas.threads.module4;
 
 import java.util.concurrent.atomic.AtomicInteger;
 

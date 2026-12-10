@@ -1,6 +1,5 @@
-package pl.bsjhx.katas.threads;
+package pl.bsjhx.katas.threads.module4;
 
-import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicReference;
 
 public class Task_7_Module_4 {
