@@ -59,7 +59,7 @@
 
 - [X] `CompletableFuture`
 - [X] `thenApply` vs `thenCompose`
-- [ ] `thenCombine`
+- [X] `thenCombine`
 - [ ] `allOf` / `anyOf`
 - [ ] Exception handling
 - [ ] Custom Executor
