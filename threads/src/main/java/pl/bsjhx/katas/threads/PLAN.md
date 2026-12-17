@@ -60,7 +60,7 @@
 - [X] `CompletableFuture`
 - [X] `thenApply` vs `thenCompose`
 - [X] `thenCombine`
-- [ ] `allOf` / `anyOf`
+- [X] `allOf` / `anyOf`
 - [ ] Exception handling
 - [ ] Custom Executor
 - [ ] Composition vs blocking
