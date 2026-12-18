@@ -62,7 +62,7 @@
 - [X] `thenCombine`
 - [X] `allOf` / `anyOf`
 - [X] Exception handling
-- [ ] Custom Executor
+- [X] Custom Executor
 - [ ] Composition vs blocking
 
 **Zadanie:** Agregowanie wyników z kilku niezależnych operacji asynchronicznych.
