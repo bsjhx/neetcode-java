@@ -61,7 +61,7 @@
 - [X] `thenApply` vs `thenCompose`
 - [X] `thenCombine`
 - [X] `allOf` / `anyOf`
-- [ ] Exception handling
+- [X] Exception handling
 - [ ] Custom Executor
 - [ ] Composition vs blocking
 
